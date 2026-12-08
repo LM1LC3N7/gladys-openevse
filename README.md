@@ -10,6 +10,8 @@ real charger. Not affiliated with OpenEVSE.**
 
 User documentation: [docs/en.md](docs/en.md) · [docs/fr.md](docs/fr.md).
 
+OpenEVSE and its logo are trademarks of OpenEVSE LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by OpenEVSE LLC.
+
 ## How it works
 
 ```

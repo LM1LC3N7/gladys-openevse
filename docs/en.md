@@ -8,6 +8,8 @@ network.
 > The integration talks to the charger as the python-openevse-http library
 > (used by Home Assistant) does. A firmware update may change the API.
 
+OpenEVSE and its logo are trademarks of OpenEVSE LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by OpenEVSE LLC.
+
 ## What you get
 
 One device per charger, with:

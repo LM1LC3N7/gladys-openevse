@@ -19,8 +19,7 @@ no RAPI, no websocket, no firmware update, no other endpoint.
 The test fixtures (`test/fixtures/fakeOpenevse.js`) are shaped like the
 fixtures of python-openevse-http's tests; their values are made up.
 
-OpenEVSE is a trademark of its owner. This project is not affiliated with,
-endorsed by or supported by OpenEVSE.
+OpenEVSE and its logo are trademarks of OpenEVSE LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by OpenEVSE LLC.
 
 The license of python-openevse-http, in full:
 

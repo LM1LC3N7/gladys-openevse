@@ -66,6 +66,8 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): official logo from the header of https://openevse.com/ (logo.png, 200x43); no terms or brand page found (site has none); OpenEVSE LLC read in the footer of https://openevse.com/.
+
 - **Version 0.1.0 set by hand** in `package.json`, `package-lock.json`, the
   manifest and the `docker_image` tag (`ghcr.io/lm1lc3n7/gladys-openevse:0.1.0`):
   the first Release (patch) gives 0.1.1.

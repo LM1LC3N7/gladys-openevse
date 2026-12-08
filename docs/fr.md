@@ -9,6 +9,8 @@ directement sur votre réseau.
 > (utilisée par Home Assistant). Une mise à jour du firmware peut changer
 > l'API.
 
+OpenEVSE et son logo sont des marques d'OpenEVSE LLC. Cette intégration est non officielle, sans lien avec OpenEVSE LLC ni approuvée par OpenEVSE LLC.
+
 ## Ce que vous obtenez
 
 Un appareil par borne, avec :
