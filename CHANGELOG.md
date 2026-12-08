@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.5] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of OpenEVSE (with its trademark notice)
@@ -87,7 +89,8 @@ the notes of the version's GitHub Release.
 - During a 5xx pause, start and the current say "server error", not "slow
   down".
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-openevse/compare/v0.1.4...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-openevse/compare/v0.1.5...HEAD
+[0.1.5]: https://github.com/LM1LC3N7/gladys-openevse/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/LM1LC3N7/gladys-openevse/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-openevse/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-openevse/compare/v0.1.1...v0.1.2
